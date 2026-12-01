@@ -5,6 +5,7 @@
 I build cross-platform apps with Flutter and Firebase (real-time chat, voice/video calling, push notifications) and design 2.4 GHz RF front-ends for anti-drone, tactical networking and GPS anti-jamming use cases.
 
 📫 **Email:** mukesh_kr_rai@live.com
+
 🌍 **Open to:** remote opportunities
 
 ---
@@ -19,6 +20,7 @@ I build cross-platform apps with Flutter and Firebase (real-time chat, voice/vid
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 **Apps:** Flutter, Dart, Firebase (Auth, Firestore, Hosting, FCM), WebRTC, Cloudflare Workers, OneSignal, REST APIs
+
 **RF:** LNA design, S-parameters, 2.4 GHz front-ends, pHEMT devices (ATF-54143 / ATF-55143)
 
 ---
