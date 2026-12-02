@@ -51,7 +51,6 @@ Lightweight calling app for small friend groups on Android and web.
 ### 📡 Project Nakshatra — RF research showcase
 Professional research website for my RF front-end work, with a dark military-style interface.
 
-🔗 **Live:** https://projectnakshatrabymkrai.netlify.app
 
 ### 🛒 PixelVault — client storefront
 Static website with WhatsApp-based ordering for a client's game account and item reselling business.
